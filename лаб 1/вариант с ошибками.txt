@@ -1,0 +1,10 @@
+PROGRAM B
+INTEGER a
+INTEGER b
+REAL r
+INTEGER a
+a = r + 1.5
+undeclaredVar = 100
+b = 10 + r
+CALL PrintData ( a, b, r )
+END B

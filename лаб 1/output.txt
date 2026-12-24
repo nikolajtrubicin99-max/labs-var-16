@@ -1,0 +1,105 @@
+  TREE 
+Program
+  Begin
+    Id -> [A]
+  Descriptions
+    Descr
+      Type -> [INTEGER]
+      VarList
+        Id -> [alpha]
+    Descr
+      Type -> [INTEGER]
+      VarList
+        Id -> [beta]
+    Descr
+      Type -> [REAL]
+      VarList
+        Id -> [delta]
+    Descr
+      Type -> [REAL]
+      VarList
+        Id -> [total]
+  Operators
+    Op
+      Id -> [alpha]
+      Expr
+        SimpleExpr
+          Const -> [100]
+    Op
+      Id -> [beta]
+      Expr
+        SimpleExpr
+          Const -> [250]
+        +
+          Expr
+            SimpleExpr
+              Id -> [alpha]
+            -
+              Expr
+                SimpleExpr
+                  Const -> [5]
+    Op
+      Id -> [delta]
+      Expr
+        SimpleExpr
+          Const -> [45.67]
+    Op
+      Id -> [total]
+      Expr
+        SimpleExpr
+          Id -> [delta]
+        +
+          Expr
+            SimpleExpr
+              Const -> [10.5]
+            -
+              Expr
+                SimpleExpr
+                  Const -> [3.2]
+    Op -> [CALL]
+      Id -> [PrintData]
+      VarList
+        Id -> [alpha]
+        Id -> [beta]
+        Id -> [delta]
+  End
+    Id -> [A]
+ TOTAL SYNTAX ERRORS: 0
+ POSTFIX 
+PSTX: PROGRAM A
+PSTX: alpha INTEGER
+PSTX: beta INTEGER
+PSTX: delta REAL
+PSTX: total REAL
+PSTX: alpha 100 = 
+PSTX: beta 250 alpha 5 - + = 
+PSTX: delta 45.67 = 
+PSTX: total delta 10.5 3.2 - + = 
+PSTX:PrintData alpha beta delta CALL
+PSTX: END A
+ TOTAL SEMANTIC ERRORS: 0
+ HASH TABLE 
+Token Type | Lexeme | Index in Hash Table
+END | END | 14
+IDENTIFIER | alpha | 18
+IDENTIFIER | delta | 40
+DELIMITER | ( | 41
+REAL_CONST | 10.5 | 42
+OPERATOR | + | 43
+INT_CONST | 100 | 44
+OPERATOR | - | 45
+DELIMITER | , | 46
+DELIMITER | ) | 47
+PROGRAM | PROGRAM | 49
+INT_CONST | 250 | 50
+INTEGER | INTEGER | 52
+INT_CONST | 5 | 53
+OPERATOR | = | 61
+IDENTIFIER | A | 65
+IDENTIFIER | beta | 69
+IDENTIFIER | total | 76
+IDENTIFIER | PrintData | 86
+REAL_CONST | 45.67 | 87
+REAL_CONST | 3.2 | 88
+CALL | CALL | 90
+REAL | REAL | 99

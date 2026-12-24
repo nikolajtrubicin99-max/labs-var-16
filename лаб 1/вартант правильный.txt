@@ -1,0 +1,11 @@
+PROGRAM A
+INTEGER alpha
+INTEGER beta
+REAL delta
+REAL total
+alpha =100
+beta = 250 + alpha - 5
+delta = 45.67
+total = delta + 10.5 - 3.2
+CALL PrintData ( alpha, beta, delta )
+END A
